@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="meteorCanvas"></canvas>
+
+<div class="container">
+  <h1>Cadastro</h1>
+
+  <input type="text" id="nome" placeholder="Nome">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="senha" placeholder="Senha">
+
+  <button onclick="cadastrar()">Cadastrar</button>
+  <button onclick="irlogin()" class="btn-login">
+    ja tenho conta</button>
+
+  <p id="mensagem"></p>
+</div>
+
+<script src="meteoros.js"></script>
+<script src="cadastro.js"></script>
+</body>
+</html>
